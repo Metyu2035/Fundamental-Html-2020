@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir</title>
+</head>
+<body>
+    <h1>Formulir Isian</h1>
+    <form action="" method="post">
+         
+        <div> 
+            <label for="">Name</label>
+            <input type="text" placeholder="Nama" name="nama"> 
+        </div>
+        <div>
+            <label for="">Email</label>
+            <input type="email" placeholder="Email" name="email">  
+        </div>
+        <div><label for="">password</label>
+        <input type="password" placeholder="password" name="password"> 
+        </div>
+        
+        <button type="submit" value="submit">Kirim</button>
+
+        <hr>
+
+        <h1>Pesanan</h1>
+      
+        <form action="/Order">
+        <div>
+            <label for=""> kaos</label>
+            <input type="radio" name="kaos" id="" value="kemeja" checked>
+            <label for=""> Baju</label>
+            <input type="radio" name="kaos" id="" value="kaos">
+           
+        </div>
+
+        <div>
+            <label for="ukuran">Ukuran</label>
+            <select name="ukuran" id="ukuran">
+            <option name="ukuran" id="ukura" value="M">Medium</option>
+            <option name="ukuran" id="ukura" value="M">Medium</option>
+            <option name="ukuran" id="ukura" value="l">Large</option>
+            </select>
+             <button type="submit">Order</button>
+
+        </div>
+
+
+        </form>
+
+
+
+    </form>
+</body>
+</html>
